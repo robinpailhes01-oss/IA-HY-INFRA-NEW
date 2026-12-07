@@ -5,6 +5,7 @@ Une ligne par décision de Robin, la plus récente en haut : la date, la décisi
 
 | Date | Décision | Raison |
 |---|---|---|
+| 2026-12-07 | Plus aucune nuit à bord vendue tant que le bateau est au port de Carnon | Interdit par le règlement de police (art. 36) et le règlement d'exploitation (art. 36) du port ; la capitainerie l'a rappelé par mail |
 | 2026-11-22 | Remplace la règle « toute écriture dans Qonto demande l'OK » : Qonto se lit ; devis, factures (envoyées après l'OK de Robin) et justificatifs autorisés ; jamais de virement, de carte ni de lien de paiement | Décision du groupe (`harmonie-group/contexte/decisions.md`) |
 | 2026-11-22 | La compta et les factures passent au comptable du groupe ; le Manager Telegram sera remplacé par le manager global | Un seul comptable et un seul manager pour tout le groupe |
 | 2026-11-22 | La production suit désormais `main` (Vercel et branche par défaut GitHub basculés par Robin) | Plus aucune mise en ligne par erreur depuis une branche `claude/...` |
